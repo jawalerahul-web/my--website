@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body{
+    background:#0f172a;
+    color:white;
+}
+
+/* Navbar */
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    padding:20px 50px;
+    background:#020617;
+}
+
+.logo{
+    font-size:22px;
+    font-weight:bold;
+    color:#38bdf8;
+}
+
+.nav-links a{
+    margin-left:20px;
+    text-decoration:none;
+    color:white;
+    transition:0.3s;
+}
+
+.nav-links a:hover{
+    color:#38bdf8;
+}
+
+/* Hero */
+.hero{
+    height:70vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    flex-direction:column;
+}
+
+.hero h1{
+    font-size:40px;
+    margin-bottom:15px;
+}
+
+.hero p{
+    color:#94a3b8;
+    margin-bottom:20px;
+}
+
+/* Buttons */
+.btn{
+    padding:10px 20px;
+    border:none;
+    border-radius:8px;
+    background:#38bdf8;
+    color:black;
+    cursor:pointer;
+    margin:5px;
+    transition:0.3s;
+}
+
+.btn:hover{
+    background:#0ea5e9;
+    transform:scale(1.1);
+}
+
+/* Cards */
+.cards{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    padding:40px;
+}
+
+.card{
+    background:#1e293b;
+    padding:20px;
+    border-radius:10px;
+    width:200px;
+    text-align:center;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    background:#334155;
+}
+
+/* Next Button */
+.next-section{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.btn-next{
+    padding:12px 25px;
+    background:#22c55e;
+    color:white;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.btn-next:hover{
+    background:#16a34a;
+    transform:scale(1.1);
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- Navbar -->
+<div class="navbar">
+    <div class="logo">MySite</div>
+    <div class="nav-links">
+        <a href="/about">About</a>
+        <a href="/gallery">Gallery</a>
+        <a href="/contact">Contact</a>
+        <a href="/blog">Blog</a>
+        <a href="/service">Service</a>
+    </div>
+</div>
+
+<!-- Hero -->
+<div class="hero">
+    <h1>Welcome to About Page 🚀</h1>
+    <p>I am learning Node.js, Express and building modern websites.</p>
+
+    <a href="/gallery"><button class="btn">Explore Gallery</button></a>
+    <a href="/contact"><button class="btn">Contact Me</button></a>
+</div>
+
+<!-- Cards -->
+<div class="cards">
+    <div class="card">
+        <h3>Skills</h3>
+        <p>HTML, CSS, JavaScript, Node.js</p>
+    </div>
+
+    <div class="card">
+        <h3>Projects</h3>
+        <p>Portfolio, Blog App</p>
+    </div>
+
+    <div class="card">
+        <h3>Goal</h3>
+        <p>Become Full Stack Developer</p>
+    </div>
+</div>
+
+<!-- Next Button -->
+<div class="next-section">
+    <a href="/gallery">
+        <button class="btn-next">Next → Gallery</button>
+    </a>
+</div>
+
+</body>
+</html>
